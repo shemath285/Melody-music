@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RainbowBeats – Free Music Player</title>
+<link rel="stylesheet" href="rainbowbeats.css">
+</head>
+<body>
+<div class="main">
+  <aside>
+    <div class="logo">🌈 RainbowBeats</div>
+    <div class="badge">No ads • No premium • Free</div>
+    <div class="nav">
+      <button class="on" data-v="home">🏠 Discover</button>
+      <button data-v="lib">❤️ Liked Songs</button>
+      <button data-v="local">📁 My Files</button>
+    </div>
+  </aside>
+  <section id="view">
+    <div class="search">
+      <input id="q" placeholder="Search any song, artist or language…">
+      <button id="go">Search</button>
+    </div>
+    <div class="chips" id="chips"></div>
+    <h2 id="title">Trending</h2>
+    <div class="grid" id="grid"></div>
+  </section>
+</div>
+
+<div class="player" id="player">
+  <div class="now"><img id="art" alt=""><div><b id="tt">Pick a song</b><span id="ar">RainbowBeats</span></div><div class="eq"><i></i><i></i><i></i><i></i></div></div>
+  <div class="ctrl">
+    <div class="btns">
+      <button id="shuf" title="Shuffle">🔀</button>
+      <button id="prev">⏮</button>
+      <button id="pp" class="play">▶</button>
+      <button id="next">⏭</button>
+      <button id="rep" title="Repeat">🔁</button>
+    </div>
+    <div class="prog"><span id="cur">0:00</span><input type="range" id="seek" min="0" max="100" value="0"><span id="dur">0:00</span></div>
+  </div>
+  <div class="vol">🔊<input type="range" id="vol" min="0" max="1" step="0.01" value="0.8" style="max-width:110px"></div>
+</div>
+<audio id="au" preload="none"></audio>
+
+<script src="rainbowbeats.js"></script>
+</body>
+</html>
